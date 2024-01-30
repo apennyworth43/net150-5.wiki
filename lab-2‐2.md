@@ -1,4 +1,4 @@
-A MAC address is a physical address that all computers have attached to them. It's much like a VIN number for a car. 
+A MAC address is a physical address that all computers have attached to them. It's much like a VIN number for a car. It's components are hexadecimal code that make up its address.
 -----------------------------------------------------------------------------------------------------------------
 The way we acquired MAC addresses is by pinging an IP address and looking in Wireshark for the MAC address.
 -----------------------------------------------------------------------------------------------------------------
