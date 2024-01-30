@@ -1,0 +1,7 @@
+A MAC address is a physical address that all computers have attached to them. It's much like a VIN number for a car. 
+-----------------------------------------------------------------------------------------------------------------
+The way we acquired MAC addresses is by pinging an IP address and looking in Wireshark for the MAC address.
+-----------------------------------------------------------------------------------------------------------------
+Wireshark is a network scanning tool that can be used to capture all network traffic that the computer its on can see. You start Wireshark by pressing the little shark fin in the top left and when you've captured ample traffic you can stop the capture by pressing the red square. You can then save the capture file to your computer for later research or comparisons.
+-----------------------------------------------------------------------------------------------------------------
+You can find a protocol in Wireshark one of two ways. The one we used in class is by typing in the protocol search bar (i.e. ICMP, TCMP, HTTP, and TCP). The one that I'm more familiar with is sorting all items in the capture by protocol and then finding the correct protocol.
