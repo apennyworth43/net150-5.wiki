@@ -1,0 +1,3 @@
+ARP is your computer figuring out where an IP address is so that its easier for the computer to send information to them in the future.
+-----------------------------------------------------------------------------------------------------------------
+To capture a packet you start a capture on Wireshark and to look through the network traffic you simply have to type what protocol you're looking for in the search bar.
