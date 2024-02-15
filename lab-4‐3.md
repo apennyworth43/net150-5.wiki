@@ -1,0 +1,1 @@
+in this lab we set up a network much akin to the one we use here at college. the main idea of the lab was to hook up one laptop to one switch and hook up a server to another and then finally hook both switches up to the same router. this showed how two switches on the same network worked as well as showing us how a network can be turned off using the router when not in use.
