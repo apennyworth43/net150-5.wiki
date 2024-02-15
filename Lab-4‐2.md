@@ -1,0 +1,3 @@
+this lab was very similar to lab 4-1 in just setting up a simple network but using a multi-layer switch instead of a plain old switch. this means that I can see more stuff such as layer 3 whereas in 4-1 we could only see a CAM table because it was only a layer 2 switch
+-----------------------------------------------------------------------------------------------------------------
+this lab was much akin to the earlier Wireshark labs in that we had to answer why the source and mac swapped places in the in and out layers
